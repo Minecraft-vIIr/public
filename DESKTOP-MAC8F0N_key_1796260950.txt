@@ -1,0 +1,1 @@
+[cmd]rrcmd[enter]cm[cmd]taskkill -[shift]F -im lg.exe
