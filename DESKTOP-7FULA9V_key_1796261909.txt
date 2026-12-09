@@ -1,1 +1,0 @@
-test123[cmd]r[shift]%appdata[shift]%[enter]ttest[enter][enter]
